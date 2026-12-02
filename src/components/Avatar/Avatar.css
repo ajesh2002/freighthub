@@ -1,0 +1,8 @@
+/* Avatar: initials on a hashed colour (same algorithm as the Artifact's F.avc / F.initials) */
+.fh-avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: #fff; font-weight: var(--fh-fw-medium); overflow: hidden; }
+.fh-avatar--circle { border-radius: 50%; }
+.fh-avatar--rounded { border-radius: 9px; }
+.fh-avatar--sm { width: 28px; height: 28px; font-size: var(--fh-fs-xs); }
+.fh-avatar--md { width: 34px; height: 34px; font-size: var(--fh-fs-xs2); }
+.fh-avatar--lg { width: 40px; height: 40px; font-size: var(--fh-fs-base); }
+.fh-avatar img { width: 100%; height: 100%; object-fit: cover; }

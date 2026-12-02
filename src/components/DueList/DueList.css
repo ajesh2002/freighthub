@@ -1,0 +1,13 @@
+/* DueList: "Due today" — time, colour dot, two lines */
+.fh-due { background: #fff; border: 1px solid var(--fh-border-soft); border-radius: var(--fh-radius-2xl); overflow: hidden; }
+.fh-due__head { display: flex; align-items: center; gap: 8px; padding: 14px 16px; }
+.fh-due__head-icon { font-size: 16px; color: var(--fh-teal-600); }
+.fh-due__title { flex: 1; margin: 0; font-size: var(--fh-fs-md2); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-due__tz { font-size: var(--fh-fs-sm); color: rgb(140, 155, 180); }
+.fh-due__row { display: flex; align-items: flex-start; gap: 12px; padding: 13px 16px; border-top: 1px solid var(--fh-divider); text-align: left; width: 100%; border-radius: 0; }
+.fh-due__row:hover { background: rgb(249, 251, 253); }
+.fh-due__time { width: 42px; flex-shrink: 0; font-size: var(--fh-fs-sm2); line-height: 18px; font-weight: var(--fh-fw-medium); color: var(--fh-text-muted); }
+.fh-due__dot { width: 7px; height: 7px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+.fh-due__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.fh-due__main { font-size: var(--fh-fs-base2); line-height: 18px; font-weight: var(--fh-fw-medium); color: var(--fh-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fh-due__sub { font-size: var(--fh-fs-sm); line-height: 16px; color: rgb(120, 138, 170); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

@@ -1,0 +1,13 @@
+/* Shared popover surface (32 uses in the Artifact: dropdowns, menus, type-ahead lists) */
+.fh-popover { background: #fff; border-radius: var(--fh-radius-xl); box-shadow: var(--fh-shadow-popover); padding: 6px; z-index: var(--fh-z-popover); }
+.fh-popover--below { position: absolute; left: 0; right: 0; top: calc(100% + 6px); }
+.fh-popover__scroll { max-height: 280px; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
+.fh-popover__empty { padding: 12px 10px; font-size: var(--fh-fs-sm2); color: var(--fh-text-muted); }
+.fh-option { width: 100%; display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: var(--fh-radius-md); text-align: left; background: transparent; }
+.fh-option:hover, .fh-option[data-active='true'] { background: rgb(244, 248, 252); }
+.fh-option[aria-selected='true'] { background: var(--fh-teal-50); }
+.fh-option__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.fh-option__label { font-size: var(--fh-fs-base2); font-weight: var(--fh-fw-medium); color: var(--fh-text); overflow: hidden; text-overflow: ellipsis; }
+.fh-option__desc { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); white-space: normal; }
+/* Transparent full-screen layer: clicking anywhere outside closes the popover (as in the Artifact) */
+.fh-backdrop { position: fixed; inset: 0; z-index: var(--fh-z-backdrop); background: transparent; cursor: default; }

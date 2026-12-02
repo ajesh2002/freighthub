@@ -1,0 +1,8 @@
+/* TypeAhead: used for Agreement, Select booking and AWB in the Artifact */
+.fh-typeahead { position: relative; min-width: 0; }
+.fh-typeahead--open { z-index: var(--fh-z-field-open); }
+.fh-typeahead__box { position: relative; z-index: var(--fh-z-field-open); }
+.fh-typeahead__box .fh-textfield--open { box-shadow: var(--fh-ring-focus); }
+.fh-typeahead__clear { width: 24px; height: 24px; border-radius: var(--fh-radius-sm); display: inline-flex; align-items: center; justify-content: center; color: rgb(120, 135, 160); flex-shrink: 0; }
+.fh-typeahead__clear:hover { background: var(--fh-surface-hover); }
+.fh-typeahead__valid { font-size: 16px; color: var(--fh-success); flex-shrink: 0; }

@@ -1,0 +1,2 @@
+/* SegmentedControl: radio group of Chips (Air | Ocean, consol type) */
+.fh-segmented { display: inline-flex; gap: 8px; flex-wrap: wrap; }

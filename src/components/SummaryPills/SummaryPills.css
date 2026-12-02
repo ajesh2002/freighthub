@@ -1,0 +1,2 @@
+/* SummaryPills: compact request summary under a page title, with a plain "Edit" text button after the last pill */
+.fh-summary { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 4px; }

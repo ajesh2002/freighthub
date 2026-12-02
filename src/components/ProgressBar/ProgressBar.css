@@ -1,0 +1,8 @@
+/* ProgressBar: utilisation bars (weight / volume) */
+.fh-progress { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.fh-progress__head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: var(--fh-fs-sm); }
+.fh-progress__label { color: var(--fh-text-muted); }
+.fh-progress__detail { color: var(--fh-text); font-weight: var(--fh-fw-medium); }
+.fh-progress__value { font-size: var(--fh-fs-base); font-weight: var(--fh-fw-bold); }
+.fh-progress__track { height: 6px; border-radius: 3px; background: var(--fh-divider-strong); overflow: hidden; }
+.fh-progress__fill { height: 100%; border-radius: 3px; transition: width 0.3s var(--fh-ease); }

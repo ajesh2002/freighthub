@@ -1,0 +1,25 @@
+/* DataTable: CSS-grid table with ARIA roles (header 12px/500 muted, 12px row padding, kebab-only row action) */
+.fh-table-wrap { overflow-x: auto; border-radius: var(--fh-radius-2xl); background: #fff; border: 1px solid var(--fh-border-soft); }
+.fh-table { min-width: var(--fh-table-min, 0); }
+.fh-table__row { display: grid; grid-template-columns: var(--fh-table-cols); column-gap: 14px; align-items: center; padding: 0 16px; }
+.fh-table__head { background: var(--fh-surface-muted); border-bottom: 1px solid var(--fh-divider-strong); min-height: 36px; font-size: var(--fh-fs-sm); font-weight: var(--fh-fw-medium); color: var(--fh-text-muted); }
+.fh-table__body .fh-table__row { min-height: 54px; padding-top: 10px; padding-bottom: 10px; border-top: 1px solid var(--fh-divider); background: #fff; }
+.fh-table__body .fh-table__row:first-child { border-top: none; }
+.fh-table__body .fh-table__row[data-clickable='true'] { cursor: pointer; }
+.fh-table__body .fh-table__row:hover { background: rgb(249, 251, 253); }
+.fh-table__body .fh-table__row[data-selected='true'] { background: rgb(240, 250, 250); }
+.fh-table__body .fh-table__row[data-pinned='true'] { background: rgb(232, 247, 248); }
+.fh-table__body .fh-table__row:focus-visible { outline: none; box-shadow: inset 0 0 0 2px rgba(1, 193, 195, 0.5); }
+.fh-table__cell { min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: var(--fh-fs-base2); color: var(--fh-text); }
+.fh-table__cell--right { text-align: right; align-items: flex-end; }
+.fh-table__cell--row { flex-direction: row; align-items: center; gap: 10px; }
+.fh-table__main { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fh-table__sub { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fh-table__main--link { color: var(--fh-link-strong); font-weight: var(--fh-fw-link) !important; text-align: left; font-size: var(--fh-fs-base2); }
+.fh-table__main--link:hover { color: var(--fh-link-strong-hover); }
+.fh-table__main--muted { color: var(--fh-text-muted); }
+.fh-table__main--num { font-weight: var(--fh-fw-medium); }
+.fh-table__sort { display: inline-flex; align-items: center; gap: 4px; font: inherit; color: inherit; }
+.fh-table__sort:hover { color: var(--fh-text); }
+.fh-table__actions { display: flex; justify-content: flex-end; }
+.fh-table__empty { padding: 24px; }

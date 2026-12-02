@@ -1,0 +1,3 @@
+/* InfoPill: static outlined summary pill (customer, lane, mode, weight … under a page title) */
+.fh-infopill { display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 10px; border-radius: 13px; background: #fff; box-shadow: var(--fh-ring); font-size: var(--fh-fs-sm); font-weight: var(--fh-fw-medium); color: var(--fh-text); white-space: nowrap; }
+.fh-infopill__icon { font-size: 12px; color: var(--fh-text-muted); }

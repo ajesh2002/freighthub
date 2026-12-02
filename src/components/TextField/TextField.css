@@ -1,0 +1,16 @@
+/* TextField: 38 / 40 / 42px high, 8-10px radius, 1px inset border, teal focus ring (43 uses of the 38px signature) */
+.fh-textfield { display: flex; align-items: center; gap: 6px; padding: 0 12px; background: #fff; box-shadow: var(--fh-ring); border-radius: var(--fh-radius-md); min-width: 0; }
+.fh-textfield--md { height: var(--fh-field-md); }
+.fh-textfield--lg { height: var(--fh-field-lg); border-radius: var(--fh-radius-lg); }
+.fh-textfield--xl { height: var(--fh-field-xl); border-radius: var(--fh-radius-lg); }
+.fh-textfield:focus-within { box-shadow: var(--fh-ring-focus); }
+.fh-textfield--invalid, .fh-textfield--invalid:focus-within { box-shadow: var(--fh-ring-error); }
+.fh-textfield--disabled { background: var(--fh-surface-muted); opacity: 0.7; }
+.fh-textfield__input { flex: 1; min-width: 0; height: 100%; border: none; outline: none; background: transparent; font-size: var(--fh-fs-base2); color: var(--fh-text); font-family: inherit; }
+.fh-textfield--lg .fh-textfield__input, .fh-textfield--xl .fh-textfield__input { font-size: var(--fh-fs-md); }
+.fh-textfield__adorn { font-size: var(--fh-fs-sm2); color: var(--fh-text-muted); white-space: nowrap; flex-shrink: 0; }
+.fh-textfield__icon { font-size: 15px; color: var(--fh-text-subtle); flex-shrink: 0; }
+
+.fh-textarea { width: 100%; border: none; outline: none; background: #fff; box-shadow: var(--fh-ring); border-radius: var(--fh-radius-md); padding: 10px 12px; font-size: var(--fh-fs-base); line-height: 19px; color: var(--fh-text); resize: vertical; font-family: inherit; }
+.fh-textarea:focus { box-shadow: var(--fh-ring-focus); }
+.fh-textarea--invalid, .fh-textarea--invalid:focus { box-shadow: var(--fh-ring-error); }

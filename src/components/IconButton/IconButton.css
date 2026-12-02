@@ -1,0 +1,12 @@
+/* IconButton: 32px outlined circle is the Artifact's back / more-actions control */
+.fh-iconbtn { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--fh-text); border-radius: 50%; }
+.fh-iconbtn--sm { width: var(--fh-control-sm); height: var(--fh-control-sm); font-size: 14px; }
+.fh-iconbtn--md { width: var(--fh-control-md); height: var(--fh-control-md); font-size: 16px; }
+.fh-iconbtn--lg { width: 36px; height: 36px; font-size: 16px; }
+.fh-iconbtn--rounded { border-radius: var(--fh-radius-md); }
+.fh-iconbtn--outline { background: #fff; box-shadow: var(--fh-ring); }
+.fh-iconbtn--outline:hover { background: rgb(240, 244, 249); }
+.fh-iconbtn--plain { background: transparent; color: var(--fh-text-muted); }
+.fh-iconbtn--plain:hover { background: var(--fh-surface-hover); }
+.fh-iconbtn--teal { background: transparent; color: var(--fh-teal-600); }
+.fh-iconbtn--teal:hover { background: var(--fh-teal-active-bg); }

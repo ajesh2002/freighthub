@@ -1,0 +1,10 @@
+/* Select: button trigger + popover listbox (the Artifact's service-type / duration dropdowns) */
+.fh-select { position: relative; min-width: 0; }
+.fh-select--open { z-index: var(--fh-z-field-open); }
+.fh-select__trigger { width: 100%; display: flex; align-items: center; gap: 8px; padding: 0 10px 0 12px; background: #fff; box-shadow: var(--fh-ring); border-radius: var(--fh-radius-md); text-align: left; font-size: var(--fh-fs-base2); color: var(--fh-text); }
+.fh-select__trigger--md { height: var(--fh-field-md) !important; }
+.fh-select__trigger--lg { height: var(--fh-field-lg) !important; }
+.fh-select__trigger[aria-expanded='true'] { box-shadow: var(--fh-ring-focus); }
+.fh-select__value { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fh-select__placeholder { color: var(--fh-text-placeholder); }
+.fh-select__chev { font-size: 15px; color: rgb(120, 135, 160); flex-shrink: 0; }

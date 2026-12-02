@@ -1,0 +1,38 @@
+/* Button: values from the Artifact's 745 <button> elements (see ANALYSIS.md, "Button signatures") */
+.fh-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  white-space: nowrap; font-weight: var(--fh-fw-medium); text-decoration: none;
+  border-radius: var(--fh-radius-pill); position: relative;
+}
+.fh-btn--square { border-radius: var(--fh-radius-md); }
+.fh-btn--full { width: 100%; }
+
+.fh-btn--sm { height: var(--fh-control-sm); padding: 0 14px; font-size: var(--fh-fs-sm); }
+.fh-btn--md { height: var(--fh-control-md); padding: 0 18px; font-size: var(--fh-fs-base); }
+.fh-btn--lg { height: var(--fh-control-lg); padding: 0 20px; font-size: var(--fh-fs-base2); }
+
+.fh-btn--primary { background: var(--fh-navy-700); color: #fff; }
+.fh-btn--primary:hover:not(:disabled) { background: var(--fh-navy-800); }
+
+.fh-btn--secondary { background: #fff; color: var(--fh-text); box-shadow: var(--fh-ring); }
+.fh-btn--secondary:hover:not(:disabled) { background: var(--fh-surface-hover-soft); }
+
+.fh-btn--tonal { background: #fff; color: var(--fh-teal-600); box-shadow: var(--fh-ring-teal); }
+.fh-btn--tonal:hover:not(:disabled) { background: var(--fh-teal-50); }
+
+.fh-btn--danger { background: var(--fh-danger); color: #fff; }
+.fh-btn--danger:hover:not(:disabled) { background: rgb(170, 35, 28); }
+
+.fh-btn--link, .fh-btn--link-muted { height: auto; padding: 0 2px; border-radius: var(--fh-radius-sm); font-size: var(--fh-fs-sm2); gap: 5px; }
+.fh-btn--link { color: var(--fh-link); }
+.fh-btn--link:hover:not(:disabled) { color: var(--fh-link-hover); }
+.fh-btn--link-muted { color: var(--fh-text-muted); }
+.fh-btn--link-muted:hover:not(:disabled) { color: var(--fh-text); }
+.fh-btn--underline { text-decoration: underline; }
+
+/* "Looks disabled, still clickable": the Artifact greys the primary action until the form is valid,
+   but keeps it clickable so it can explain what is missing (toast). */
+.fh-btn--soft-disabled { background: var(--fh-muted-fill) !important; color: #fff !important; }
+
+.fh-btn:disabled { opacity: 0.5; }
+.fh-btn__spinner { animation: fhSpin 0.9s linear infinite; }

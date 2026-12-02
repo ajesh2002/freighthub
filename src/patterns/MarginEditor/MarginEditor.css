@@ -1,0 +1,17 @@
+/* MarginEditor: margin stepper + price-to-customer input + profit + floor warning */
+.fh-margin { display: flex; flex-direction: column; gap: 10px; }
+.fh-margin__title { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); }
+.fh-margin__row { display: flex; align-items: center; gap: 10px; }
+.fh-margin__label { flex: 1; font-size: var(--fh-fs-sm2); color: var(--fh-text-secondary); }
+.fh-margin__stepper { display: flex; align-items: center; border-radius: 17px; box-shadow: var(--fh-ring); height: 34px; }
+.fh-margin__step { width: 32px; height: 32px; border-radius: 17px; display: inline-flex; align-items: center; justify-content: center; color: var(--fh-text); font-size: 14px; }
+.fh-margin__step:hover:not(:disabled) { background: rgb(244, 246, 250); }
+.fh-margin__value { min-width: 56px; text-align: center; font-size: var(--fh-fs-md); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-margin__value--low { color: var(--fh-danger); }
+.fh-margin__price { width: 140px; height: 34px; border-radius: 17px; box-shadow: var(--fh-ring); display: flex; align-items: center; gap: 4px; padding: 0 12px; }
+.fh-margin__price:focus-within { box-shadow: var(--fh-ring-focus); }
+.fh-margin__price input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; font-size: var(--fh-fs-md); font-weight: var(--fh-fw-medium); font-family: inherit; color: var(--fh-text); text-align: right; }
+.fh-margin__cur { font-size: var(--fh-fs-base); color: var(--fh-text-muted); }
+.fh-margin__profit { display: flex; justify-content: space-between; gap: 10px; font-size: var(--fh-fs-sm2); }
+.fh-margin__profit span:last-child { font-weight: var(--fh-fw-medium); color: var(--fh-success); }
+.fh-margin__warn { font-size: var(--fh-fs-xs2); color: var(--fh-danger); }

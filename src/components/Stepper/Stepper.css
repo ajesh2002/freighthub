@@ -1,0 +1,13 @@
+/* Stepper: numbered circles joined by a line (negotiation dialog, booking flow) */
+.fh-stepper { display: flex; align-items: center; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.fh-stepper__step { display: flex; align-items: center; gap: 8px; flex: 1 1 auto; min-width: 0; }
+.fh-stepper__step:last-child { flex: 0 0 auto; }
+.fh-stepper__dot { width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: var(--fh-fs-xs2); font-weight: var(--fh-fw-bold); flex-shrink: 0; background: var(--fh-border-soft); color: var(--fh-text-subtle); }
+.fh-stepper__label { font-size: var(--fh-fs-base); font-weight: var(--fh-fw-medium); white-space: nowrap; color: var(--fh-text-subtle); }
+.fh-stepper__line { flex: 1; height: 2px; border-radius: 1px; background: var(--fh-border-soft); min-width: 12px; }
+.fh-stepper--short .fh-stepper__line { flex: none; width: 24px; height: 1px; background: rgb(214, 222, 234); }
+.fh-stepper__step[data-state='done'] .fh-stepper__dot { background: rgb(1, 150, 160); color: #fff; }
+.fh-stepper__step[data-state='current'] .fh-stepper__dot { background: var(--fh-navy-700); color: #fff; }
+.fh-stepper__step[data-state='done'] .fh-stepper__label, .fh-stepper__step[data-state='current'] .fh-stepper__label { color: var(--fh-text); }
+.fh-stepper__step[data-state='done'] .fh-stepper__line { background: rgb(1, 150, 160); }
+@media (max-width: 480px) { .fh-stepper__label { display: none; } .fh-stepper__step[data-state='current'] .fh-stepper__label { display: inline; } }

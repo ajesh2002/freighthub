@@ -1,0 +1,11 @@
+/* Menu: kebab / "more actions" popover */
+.fh-menu { position: relative; display: inline-block; }
+.fh-menu__panel { position: absolute; top: 42px; z-index: var(--fh-z-popover); overflow-y: auto; max-height: 60vh; background: #fff; border-radius: 14px; box-shadow: 0 0 0 1px var(--fh-border-soft), 0 18px 40px -12px rgba(8, 24, 44, 0.28); padding: 6px; display: flex; flex-direction: column; gap: 1px; animation: fhIn 0.15s ease; }
+.fh-menu__panel--end { right: 0; }
+.fh-menu__panel--start { left: 0; }
+.fh-menu__item { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border-radius: var(--fh-radius-lg); text-align: left; font-size: var(--fh-fs-base); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-menu__item:hover:not(:disabled), .fh-menu__item[data-active='true'] { background: rgb(244, 248, 251); }
+.fh-menu__item--danger { color: var(--fh-danger); }
+.fh-menu__item:disabled { opacity: 0.45; }
+.fh-menu__icon { font-size: 15px; flex-shrink: 0; }
+.fh-menu__sep { height: 1px; background: var(--fh-divider); margin: 4px 6px; }

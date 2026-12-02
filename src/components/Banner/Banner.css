@@ -1,0 +1,21 @@
+/* HighlightBanner: the coloured banner under a page title. InfoBar: its one-line closeable sibling. */
+.fh-banner { border-radius: var(--fh-radius-2xl); padding: 16px 18px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--fh-bn-bg); box-shadow: inset 0 0 0 1px var(--fh-bn-bd); }
+.fh-banner__icon { width: 40px; height: 40px; border-radius: var(--fh-radius-xl); background: var(--fh-bn-ibg); color: var(--fh-bn-fg); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 18px; }
+.fh-banner__text { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.fh-banner__kicker { font-size: var(--fh-fs-sm); font-weight: var(--fh-fw-medium); letter-spacing: 0.04em; text-transform: uppercase; color: var(--fh-bn-fg); }
+.fh-banner__title { margin: 0; font-size: var(--fh-fs-xl); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-banner__desc { font-size: var(--fh-fs-base); line-height: 19px; color: var(--fh-text-secondary); }
+.fh-banner__actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+
+.fh-banner--success, .fh-infobar--success { --fh-bn-bg: var(--fh-success-soft); --fh-bn-bd: var(--fh-success-border); --fh-bn-ibg: rgb(219, 244, 231); --fh-bn-fg: var(--fh-success); }
+.fh-banner--warning, .fh-infobar--warning { --fh-bn-bg: var(--fh-warning-soft); --fh-bn-bd: var(--fh-warning-border); --fh-bn-ibg: rgb(255, 236, 210); --fh-bn-fg: rgb(180, 90, 10); }
+.fh-banner--info, .fh-infobar--info { --fh-bn-bg: var(--fh-teal-50); --fh-bn-bd: var(--fh-teal-border); --fh-bn-ibg: var(--fh-teal-100); --fh-bn-fg: var(--fh-teal-700); }
+.fh-banner--purple, .fh-infobar--purple { --fh-bn-bg: rgb(246, 243, 254); --fh-bn-bd: rgb(215, 205, 245); --fh-bn-ibg: rgb(236, 230, 252); --fh-bn-fg: rgb(100, 70, 190); }
+.fh-banner--danger, .fh-infobar--danger { --fh-bn-bg: rgb(254, 242, 241); --fh-bn-bd: rgb(247, 205, 201); --fh-bn-ibg: var(--fh-danger-bg); --fh-bn-fg: var(--fh-danger); }
+.fh-banner--neutral, .fh-infobar--neutral { --fh-bn-bg: rgb(247, 249, 252); --fh-bn-bd: var(--fh-border-soft); --fh-bn-ibg: var(--fh-divider); --fh-bn-fg: rgb(80, 95, 120); }
+
+.fh-infobar { border-radius: var(--fh-radius-2xl); padding: 12px 16px; display: flex; align-items: center; gap: 12px; background: var(--fh-bn-bg); box-shadow: inset 0 0 0 1px var(--fh-bn-bd); }
+.fh-infobar__icon { font-size: 20px; color: var(--fh-bn-fg); flex-shrink: 0; }
+.fh-infobar__text { flex: 1; min-width: 0; font-size: var(--fh-fs-md); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-infobar__close { width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: rgb(70, 100, 90); flex-shrink: 0; }
+.fh-infobar__close:hover { background: rgba(20, 130, 85, 0.12); }

@@ -1,0 +1,10 @@
+/* SplitLayout: main column + right rail. Responsive via a container query (stacks at ≤1060px), like the Artifact's data-rv rules. */
+.fh-split { container-type: inline-size; container-name: fh-split; width: 100%; }
+.fh-split__grid { display: flex; align-items: flex-start; gap: 16px; }
+.fh-split__main { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.fh-split__side { width: var(--fh-split-side, 340px); flex-shrink: 0; display: flex; flex-direction: column; gap: 16px; }
+@container fh-split (max-width: 1060px) {
+  .fh-split__grid { flex-direction: column; }
+  .fh-split__side { width: 100%; flex: none; flex-direction: row; flex-wrap: wrap; align-items: stretch; }
+  .fh-split__side > * { flex: 1 1 300px; }
+}

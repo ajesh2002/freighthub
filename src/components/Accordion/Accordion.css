@@ -1,0 +1,12 @@
+/* Accordion: the "Charges details" groups (header row with total, nested line items) */
+.fh-accordion__item { border-bottom: 1px solid var(--fh-divider); }
+.fh-accordion__head { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) var(--fh-acc-end, 140px); gap: 12px; align-items: center; padding: 11px 20px; background: rgb(252, 253, 254); text-align: left; border-radius: 0; }
+.fh-accordion__head:hover { background: rgb(246, 249, 252); }
+.fh-accordion__title { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fh-accordion__chev { font-size: 14px; color: var(--fh-text-muted); transition: transform 0.15s ease; }
+.fh-accordion__item[data-open='false'] .fh-accordion__chev { transform: rotate(-90deg); }
+.fh-accordion__label { font-size: var(--fh-fs-base2); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-accordion__meta { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); }
+.fh-accordion__end { text-align: right; font-size: var(--fh-fs-base2); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-accordion__line { display: grid; grid-template-columns: minmax(0, 1fr) var(--fh-acc-end, 140px); gap: 12px; padding: 9px 20px 9px 42px; border-top: 1px solid rgb(244, 246, 250); font-size: var(--fh-fs-base); }
+.fh-accordion__line > span:last-child { text-align: right; font-weight: var(--fh-fw-medium); }

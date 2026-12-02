@@ -1,0 +1,8 @@
+/* Modal: 12 dialogs in the Artifact share this shell (overlay z 200, 16px radius, 22px padding) */
+.fh-modal-overlay { position: fixed; inset: 0; z-index: var(--fh-z-overlay); background: var(--fh-overlay); display: flex; align-items: center; justify-content: center; padding: 20px; overflow-y: auto; }
+.fh-modal { width: 100%; background: #fff; border-radius: var(--fh-radius-3xl); box-shadow: var(--fh-shadow-modal); padding: 22px; display: flex; flex-direction: column; gap: 16px; outline: none; }
+.fh-modal__head { display: flex; align-items: flex-start; gap: 12px; }
+.fh-modal__titles { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.fh-modal__title { margin: 0; font-size: var(--fh-fs-xl); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-modal__desc { margin: 0; font-size: var(--fh-fs-base); line-height: 19px; color: var(--fh-text-muted); }
+.fh-modal__footer { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }

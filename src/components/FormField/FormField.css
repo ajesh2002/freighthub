@@ -1,0 +1,8 @@
+/* FormField: label above control, 7px gap, red asterisk, helper / error line */
+.fh-formfield { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.fh-formfield__label { font-size: var(--fh-fs-sm2); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-formfield__label--lg { font-size: var(--fh-fs-base); }
+.fh-formfield__req { color: var(--fh-danger); margin-left: 3px; }
+.fh-formfield__opt { font-weight: var(--fh-fw-regular); color: var(--fh-text-muted); margin-left: 4px; }
+.fh-formfield__help { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); }
+.fh-formfield__error { font-size: var(--fh-fs-sm); color: var(--fh-danger); }

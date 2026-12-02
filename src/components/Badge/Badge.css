@@ -1,0 +1,19 @@
+/* Badge: status pills (27 + 22 uses of the two main sizes in the Artifact) */
+.fh-badge { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-weight: var(--fh-fw-medium); max-width: 100%; }
+.fh-badge--sm { padding: 2px 8px; border-radius: 9px; font-size: var(--fh-fs-xs); }
+.fh-badge--md { padding: 3px 9px; border-radius: 10px; font-size: var(--fh-fs-xs2); }
+/* dot badge = KPI footer pill */
+.fh-badge--dot { height: 22px; padding: 0 9px; border-radius: 11px; font-size: var(--fh-fs-xs2); }
+.fh-badge__dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+.fh-badge__text { overflow: hidden; text-overflow: ellipsis; }
+.fh-badge--good { background: var(--fh-tone-good-bg); color: var(--fh-tone-good-fg); }
+.fh-badge--warn { background: var(--fh-tone-warn-bg); color: var(--fh-tone-warn-fg); }
+.fh-badge--bad { background: var(--fh-tone-bad-bg); color: var(--fh-tone-bad-fg); }
+.fh-badge--info { background: var(--fh-tone-info-bg); color: var(--fh-tone-info-fg); }
+.fh-badge--teal { background: var(--fh-tone-teal-bg); color: var(--fh-tone-teal-fg); }
+.fh-badge--neutral { background: var(--fh-tone-neutral-bg); color: var(--fh-tone-neutral-fg); }
+.fh-badge--purple { background: var(--fh-tone-purple-bg); color: var(--fh-tone-purple-fg); }
+.fh-badge--indigo { background: var(--fh-tone-indigo-bg); color: var(--fh-tone-indigo-fg); }
+.fh-badge--pink { background: var(--fh-tone-pink-bg); color: var(--fh-tone-pink-fg); }
+.fh-badge--cyan { background: var(--fh-tone-cyan-bg); color: var(--fh-tone-cyan-fg); }
+.fh-badge--lime { background: var(--fh-tone-lime-bg); color: var(--fh-tone-lime-fg); }

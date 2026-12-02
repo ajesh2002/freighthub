@@ -1,0 +1,6 @@
+/* Chip: selectable pill (Air/Ocean, consol type, list segments) */
+.fh-chip { display: inline-flex; align-items: center; gap: 6px; height: var(--fh-control-md); padding: 0 14px; border-radius: 16px; font-size: var(--fh-fs-base); font-weight: var(--fh-fw-medium); white-space: nowrap; background: #fff; color: var(--fh-text); box-shadow: var(--fh-ring); }
+.fh-chip:hover:not(:disabled):not([aria-checked='true']):not([aria-pressed='true']) { background: var(--fh-surface-hover-soft); }
+.fh-chip--sm { height: var(--fh-control-sm); padding: 0 12px; font-size: var(--fh-fs-sm2); border-radius: 14px; }
+.fh-chip[aria-checked='true'], .fh-chip[aria-pressed='true'] { background: var(--fh-navy-700); color: #fff; box-shadow: none; }
+.fh-chip__count { font-size: var(--fh-fs-xs); opacity: 0.7; }

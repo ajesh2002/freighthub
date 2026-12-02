@@ -1,0 +1,8 @@
+/* ActivityTimeline: the "Activity" log on detail pages (8px teal dot, title, detail, time) */
+.fh-timeline { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.fh-timeline__item { display: flex; gap: 10px; padding: 7px 0; }
+.fh-timeline__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--fh-teal-500); margin-top: 6px; flex-shrink: 0; }
+.fh-timeline__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.fh-timeline__title { font-size: var(--fh-fs-base); font-weight: var(--fh-fw-medium); color: var(--fh-text); }
+.fh-timeline__detail { font-size: var(--fh-fs-sm); color: var(--fh-text-muted); }
+.fh-timeline__time { font-size: var(--fh-fs-xs2); color: var(--fh-text-subtle); white-space: nowrap; }

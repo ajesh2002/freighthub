@@ -1,0 +1,188 @@
+/*
+ * FreightHub design tokens.
+ * Every value below is taken from the Artifact's inline styles / global CSS
+ * (see ANALYSIS.md for the frequency table they were derived from).
+ */
+:root {
+  color-scheme: light;
+
+  /* ---- text ---- */
+  --fh-text: rgb(51, 75, 117);              /* 1,320 uses: default text */
+  --fh-text-strong: rgb(20, 35, 70);        /* the Artifact remaps this to --fh-text globally; kept for dark-on-light emphasis */
+  --fh-text-secondary: rgb(70, 88, 120);
+  --fh-text-muted: rgb(100, 124, 166);      /* 821 uses: secondary labels */
+  --fh-text-subtle: rgb(130, 145, 170);
+  --fh-text-placeholder: rgb(140, 156, 185);
+  --fh-text-inverse: #fff;
+  --fh-link: rgb(0, 110, 125);
+  --fh-link-hover: rgb(0, 80, 95);
+  --fh-link-strong: rgb(0, 95, 200);        /* first-column record links */
+  --fh-link-strong-hover: rgb(0, 60, 150);
+
+  /* ---- brand ---- */
+  --fh-navy-950: rgb(0, 36, 58);
+  --fh-navy-900: rgb(0, 40, 66);
+  --fh-navy-800: rgb(0, 50, 80);
+  --fh-navy-700: rgb(0, 65, 100);           /* primary action */
+  --fh-teal-300: rgb(24, 221, 228);
+  --fh-teal-400: rgb(1, 193, 195);
+  --fh-teal-500: rgb(1, 170, 175);          /* focus / selected borders */
+  --fh-teal-600: rgb(0, 110, 125);
+  --fh-teal-700: rgb(0, 95, 105);
+  --fh-teal-50: rgb(240, 251, 251);
+  --fh-teal-100: rgb(222, 246, 247);
+  --fh-teal-border: rgb(190, 228, 232);
+  --fh-teal-active-bg: rgb(232, 246, 248);  /* active nav item */
+
+  /* ---- surfaces ---- */
+  --fh-bg: rgb(246, 248, 251);
+  --fh-surface: #fff;
+  --fh-surface-muted: rgb(250, 251, 253);
+  --fh-surface-hover: rgb(244, 247, 251);
+  --fh-surface-hover-soft: rgb(246, 248, 251);
+  --fh-overlay: rgba(15, 28, 52, 0.45);
+
+  /* ---- lines ---- */
+  --fh-border: rgb(217, 227, 240);          /* controls (297 uses) */
+  --fh-border-soft: rgb(226, 232, 240);     /* cards / popovers */
+  --fh-divider: rgb(240, 243, 247);
+  --fh-divider-strong: rgb(236, 240, 246);
+
+  /* ---- semantic ---- */
+  --fh-success: rgb(20, 130, 85);
+  --fh-success-bg: rgb(229, 248, 239);
+  --fh-success-soft: rgb(239, 250, 244);
+  --fh-success-border: rgb(190, 232, 210);
+  --fh-warning: rgb(190, 92, 10);
+  --fh-warning-bg: rgb(255, 243, 224);
+  --fh-warning-soft: rgb(255, 248, 236);
+  --fh-warning-border: rgb(246, 220, 180);
+  --fh-danger: rgb(200, 45, 35);
+  --fh-danger-bg: rgb(254, 231, 229);
+  --fh-info: rgb(0, 95, 200);
+  --fh-info-bg: rgb(230, 241, 255);
+  --fh-purple: rgb(110, 70, 200);
+  --fh-purple-bg: rgb(240, 234, 255);
+  --fh-purple-border: rgb(170, 150, 235);
+  --fh-muted-fill: rgb(150, 170, 190);      /* "soft disabled" button fill */
+
+  /* ---- status tones (TONE map) ---- */
+  --fh-tone-good-bg: rgb(229,248,239);
+  --fh-tone-good-fg: rgb(20,130,85);
+  --fh-tone-warn-bg: rgb(255,243,224);
+  --fh-tone-warn-fg: rgb(190,92,10);
+  --fh-tone-bad-bg: rgb(254,231,229);
+  --fh-tone-bad-fg: rgb(200,45,35);
+  --fh-tone-info-bg: rgb(230,241,255);
+  --fh-tone-info-fg: rgb(0,95,200);
+  --fh-tone-teal-bg: rgb(222,246,247);
+  --fh-tone-teal-fg: rgb(0,105,115);
+  --fh-tone-neutral-bg: rgb(240,243,247);
+  --fh-tone-neutral-fg: rgb(80,95,120);
+  --fh-tone-purple-bg: rgb(240,234,255);
+  --fh-tone-purple-fg: rgb(110,70,200);
+  --fh-tone-indigo-bg: rgb(232,236,255);
+  --fh-tone-indigo-fg: rgb(60,80,200);
+  --fh-tone-pink-bg: rgb(253,232,243);
+  --fh-tone-pink-fg: rgb(180,40,120);
+  --fh-tone-cyan-bg: rgb(222,244,250);
+  --fh-tone-cyan-fg: rgb(0,115,150);
+  --fh-tone-lime-bg: rgb(236,248,224);
+  --fh-tone-lime-fg: rgb(70,130,20);
+
+  /* ---- radii ---- */
+  --fh-radius-xs: 3px;
+  --fh-radius-sm: 6px;
+  --fh-radius-md: 8px;
+  --fh-radius-lg: 10px;
+  --fh-radius-xl: 12px;
+  --fh-radius-2xl: 14px;                    /* cards (297 uses) */
+  --fh-radius-3xl: 16px;                    /* modals */
+  --fh-radius-pill: 999px;
+
+  /* ---- shadows ---- */
+  --fh-ring: inset 0 0 0 1px var(--fh-border);
+  --fh-ring-soft: inset 0 0 0 1px var(--fh-border-soft);
+  --fh-ring-teal: inset 0 0 0 1px var(--fh-teal-border);
+  --fh-ring-focus: inset 0 0 0 1.5px var(--fh-teal-500);
+  --fh-ring-error: inset 0 0 0 1.5px var(--fh-danger);
+  --fh-focus-visible: 0 0 0 3px rgba(1, 193, 195, 0.35);
+  --fh-shadow-popover: 0 18px 40px -12px rgba(8, 24, 44, 0.3), inset 0 0 0 1px var(--fh-border-soft);
+  --fh-shadow-modal: 0 24px 60px -16px rgba(15, 28, 52, 0.45);
+  --fh-shadow-hover: 0 12px 24px -16px rgba(24, 39, 75, 0.38);
+  --fh-shadow-toast: 0 16px 40px -12px rgba(8, 24, 44, 0.5);
+  --fh-shadow-sticky: 0 8px 18px -10px rgba(8, 24, 44, 0.28), 0 1px 0 rgb(232, 237, 244);
+
+  /* ---- typography ---- */
+  --fh-font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --fh-fs-2xs: 10.5px;
+  --fh-fs-xs: 11px;
+  --fh-fs-xs2: 11.5px;
+  --fh-fs-sm: 12px;
+  --fh-fs-sm2: 12.5px;
+  --fh-fs-base: 13px;
+  --fh-fs-base2: 13.5px;
+  --fh-fs-md: 14px;
+  --fh-fs-md2: 14.5px;
+  --fh-fs-lg: 15px;
+  --fh-fs-xl: 17px;
+  --fh-fs-2xl: 20px;
+  --fh-fs-3xl: 24px;
+  --fh-fs-kpi: 28px;
+  --fh-fw-regular: 400;
+  --fh-fw-medium: 500;                      /* the dominant weight (1,507 uses) */
+  --fh-fw-link: 600;                        /* record links only */
+  --fh-fw-bold: 700;
+
+  /* ---- sizing ---- */
+  --fh-control-xs: 24px;
+  --fh-control-sm: 28px;
+  --fh-control-md: 32px;
+  --fh-control-lg: 40px;
+  --fh-field-md: 38px;
+  --fh-field-lg: 40px;
+  --fh-field-xl: 42px;
+  --fh-app-header-h: 56px;
+  --fh-nav-rail-w: 76px;
+  --fh-nav-panel-w: 264px;
+
+  /* ---- spacing ---- */
+  --fh-space-1: 2px;
+  --fh-space-2: 4px;
+  --fh-space-3: 6px;
+  --fh-space-4: 8px;
+  --fh-space-5: 10px;
+  --fh-space-6: 12px;
+  --fh-space-7: 14px;
+  --fh-space-8: 16px;
+  --fh-space-9: 20px;
+  --fh-space-10: 24px;
+
+  /* ---- layering ---- */
+  --fh-z-raised: 1;
+  --fh-z-sticky: 30;
+  --fh-z-backdrop: 30;
+  --fh-z-field-open: 31;
+  --fh-z-popover: 32;
+  --fh-z-nav-panel: 45;
+  --fh-z-nav-rail: 46;
+  --fh-z-assistant: 80;
+  --fh-z-overlay: 200;
+
+  /* ---- motion ---- */
+  --fh-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --fh-dur-fast: 0.14s;
+  --fh-dur: 0.2s;
+}
+
+/* Keyframes ported 1:1 from the Artifact */
+@keyframes fhSpin { to { transform: rotate(360deg); } }
+@keyframes fhRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes fhIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes fhUp { from { opacity: 0; transform: translateY(100%); } to { opacity: 1; transform: none; } }
+@keyframes fhSlide { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fhDot { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}

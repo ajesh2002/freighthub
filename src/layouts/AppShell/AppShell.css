@@ -1,0 +1,5 @@
+/* AppShell: header + (rail | content) + floating assistant. Page-specific; kept out of the component set. */
+.fh-shell { min-height: 100vh; background: var(--fh-bg); }
+.fh-shell__header { position: sticky; top: 0; z-index: var(--fh-z-nav-rail); height: var(--fh-app-header-h); background: var(--fh-navy-700); color: #fff; display: flex; align-items: center; padding: 0 16px; }
+.fh-shell__body { display: flex; align-items: flex-start; }
+.fh-shell__main { flex: 1; min-width: 0; padding: 0 0 80px; }
